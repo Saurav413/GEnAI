@@ -80,7 +80,7 @@ curl -X POST http://localhost:8000/chat \
 ## Project Structure
 
 ```
-GEnAI/
+GenAI_project/
 ├── app/
 │   ├── main.py       # FastAPI routes
 │   ├── rag.py        # RAG pipeline (ingest + chat)
